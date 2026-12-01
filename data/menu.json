@@ -102,7 +102,7 @@
     },
     {
      "id": 8996,
-     "name": "INFLATION BUSTING DEALS",
+     "name": "MEGA CLEARANCE SPECIALS",
      "path": "specials/promotional-sale",
      "position": 7,
      "inMenu": false,
@@ -120,6 +120,30 @@
        "name": "Up to 53% Off Escape Fridge / Freezers",
        "path": "specials/promotional-sale/fridges",
        "position": 2,
+       "inMenu": true,
+       "children": []
+      },
+      {
+       "id": 9269,
+       "name": "Up To 51% Off Batteries",
+       "path": "specials/promotional-sale/up-to-51-off-batteries",
+       "position": 3,
+       "inMenu": true,
+       "children": []
+      },
+      {
+       "id": 9275,
+       "name": "Up to 56% Off 4WD Rear Drawers",
+       "path": "specials/promotional-sale/drawers",
+       "position": 4,
+       "inMenu": true,
+       "children": []
+      },
+      {
+       "id": 9281,
+       "name": "Up To 50% Off LED Driving Lights",
+       "path": "specials/promotional-sale/driving-lights",
+       "position": 5,
        "inMenu": true,
        "children": []
       }
