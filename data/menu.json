@@ -16,48 +16,8 @@
      "name": "Black Friday Sale",
      "path": "specials/black-friday-deals",
      "position": 1,
-     "inMenu": true,
+     "inMenu": false,
      "children": [
-      {
-       "id": 8870,
-       "name": "Up To 54% Off 12V Power Deals",
-       "path": "specials/black-friday-deals/batteries",
-       "position": 1,
-       "inMenu": true,
-       "children": []
-      },
-      {
-       "id": 8867,
-       "name": "Up To 54% Off LED Light Deals",
-       "path": "specials/black-friday-deals/driving-lights",
-       "position": 2,
-       "inMenu": true,
-       "children": []
-      },
-      {
-       "id": 8858,
-       "name": "Up To 56% Off Drawer Deals",
-       "path": "specials/black-friday-deals/drawers",
-       "position": 3,
-       "inMenu": true,
-       "children": []
-      },
-      {
-       "id": 9251,
-       "name": "Up To 51% Off Solar Deals",
-       "path": "specials/black-friday-deals/bf-solar",
-       "position": 4,
-       "inMenu": true,
-       "children": []
-      },
-      {
-       "id": 9254,
-       "name": "Up To 58% Off Fridge Deals",
-       "path": "specials/black-friday-deals/bf-fridges",
-       "position": 5,
-       "inMenu": true,
-       "children": []
-      },
       {
        "id": 9203,
        "name": "Black Friday Battery & 12V Sale",
@@ -105,7 +65,7 @@
      "name": "MEGA CLEARANCE SPECIALS",
      "path": "specials/promotional-sale",
      "position": 7,
-     "inMenu": false,
+     "inMenu": true,
      "children": [
       {
        "id": 8864,
@@ -117,7 +77,7 @@
       },
       {
        "id": 8861,
-       "name": "Up to 53% Off Escape Fridge / Freezers",
+       "name": "Up to 52% Off Escape Fridge / Freezers",
        "path": "specials/promotional-sale/fridges",
        "position": 2,
        "inMenu": true,
@@ -126,7 +86,7 @@
       {
        "id": 9269,
        "name": "Up To 51% Off Batteries",
-       "path": "specials/promotional-sale/up-to-51-off-batteries",
+       "path": "specials/promotional-sale/batteries",
        "position": 3,
        "inMenu": true,
        "children": []
@@ -192,7 +152,7 @@
     },
     {
      "id": 8142,
-     "name": "40-70% Off Specials",
+     "name": "50-78% Off Specials",
      "path": "specials/unbeatable-bargains",
      "position": 22,
      "inMenu": true,
