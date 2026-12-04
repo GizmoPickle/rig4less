@@ -616,14 +616,6 @@
      ]
     },
     {
-     "id": 8069,
-     "name": "Kings Ice Boxes",
-     "path": "fridge-freezers/cooler-box",
-     "position": 9,
-     "inMenu": true,
-     "children": []
-    },
-    {
      "id": 7463,
      "name": "Fridge Accessories",
      "path": "fridge-freezers/fridge-accessories",
