@@ -110,6 +110,47 @@
      ]
     },
     {
+     "id": 4909,
+     "name": "Supa Popular Christmas Gifts",
+     "path": "specials/christmas-gift-ideas",
+     "position": 9,
+     "inMenu": true,
+     "children": [
+      {
+       "id": 9287,
+       "name": "Gifts Under $200",
+       "path": "specials/christmas-gift-ideas/gifts-under-200",
+       "position": 1,
+       "inMenu": true,
+       "children": []
+      },
+      {
+       "id": 9290,
+       "name": "Gifts Under $100",
+       "path": "specials/christmas-gift-ideas/gifts-under-100",
+       "position": 2,
+       "inMenu": true,
+       "children": []
+      },
+      {
+       "id": 9293,
+       "name": "Gifts Under $50",
+       "path": "specials/christmas-gift-ideas/gifts-under-50",
+       "position": 3,
+       "inMenu": true,
+       "children": []
+      },
+      {
+       "id": 9296,
+       "name": "Gifts Under $20",
+       "path": "specials/christmas-gift-ideas/gifts-under-20",
+       "position": 4,
+       "inMenu": true,
+       "children": []
+      }
+     ]
+    },
+    {
      "id": 8022,
      "name": "Boxing Day Sale",
      "path": "specials/boxing-day-sale",
@@ -1267,26 +1308,10 @@
        "inMenu": true,
        "children": [
         {
-         "id": 2534,
-         "name": "2.5 x 2.5m Awning Tent",
-         "path": "camping/awnings/awning-tents/awning-tent-2-5x2-5m",
-         "position": 1,
-         "inMenu": true,
-         "children": []
-        },
-        {
          "id": 2531,
          "name": "2 x 2.5m Awning Tent",
          "path": "camping/awnings/awning-tents/awning-tent-2x2-5m",
          "position": 2,
-         "inMenu": true,
-         "children": []
-        },
-        {
-         "id": 2537,
-         "name": "2 x 3m Awning Tent",
-         "path": "camping/awnings/awning-tents/awning-tent-2x3m",
-         "position": 3,
          "inMenu": true,
          "children": []
         }
@@ -1387,31 +1412,6 @@
        "name": "Kids Sleeping Bags",
        "path": "camping/sleeping-bags/kids-sleeping-bag",
        "position": 4,
-       "inMenu": true,
-       "children": []
-      }
-     ]
-    },
-    {
-     "id": 3061,
-     "name": "Tents",
-     "path": "camping/tents",
-     "position": 7,
-     "inMenu": true,
-     "children": [
-      {
-       "id": 8293,
-       "name": "4-6 Person Tent",
-       "path": "camping/tents/4-6-person-tent",
-       "position": 1,
-       "inMenu": true,
-       "children": []
-      },
-      {
-       "id": 8296,
-       "name": "6-8 Person Tent",
-       "path": "camping/tents/6-8-person-tent",
-       "position": 2,
        "inMenu": true,
        "children": []
       }
@@ -3797,6 +3797,14 @@
          "name": "Capalaba",
          "path": "stores/qld-locations/company-stores/4wd-supacentre-capalaba",
          "position": 6,
+         "inMenu": true,
+         "children": []
+        },
+        {
+         "id": 9185,
+         "name": "Gympie",
+         "path": "stores/qld-locations/company-stores/4wd-supacentre-gympie",
+         "position": 7,
          "inMenu": true,
          "children": []
         },
