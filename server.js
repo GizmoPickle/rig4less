@@ -5,7 +5,6 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { crawl } from './lib/crawl.js';
 import { readJson, emptyHistory } from './lib/db.js';
-import { gql, SEARCH_QUERY } from './lib/store.js';
 import { createApi } from './lib/api.js';
 import { readDetails } from './lib/details.js';
 
@@ -22,11 +21,9 @@ const state = {
 };
 
 const api = createApi(state, {
+  // The store's own search has no public API since it moved to Shopify, so
+  // search ranks matches itself, as the static site always has.
   loadDetails: async (sku) => readDetails(sku),
-  rankSearch: async (q) => {
-    const data = await gql(SEARCH_QUERY, { q, size: 120 }, { retries: 1, timeoutMs: 15000 });
-    return data.products.items.map((i) => i.sku);
-  },
 });
 
 async function runCrawl() {
