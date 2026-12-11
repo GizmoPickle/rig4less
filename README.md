@@ -24,7 +24,7 @@ The site is plain static files hosted on GitHub Pages. There's no server.
 `.github/workflows/update.yml` is scheduled every 3 hours (GitHub skips some scheduled runs, so expect updates several times a day) and runs on every push to `main`:
 
 1. reads the whole catalogue from the store (~5,000 products), plus a batch of
-   product pages and categories (at most ~12 minutes, oldest first),
+   product pages and categories (one request every 0.6 s, at most ~12 minutes, oldest first),
 2. commits the updated price history (`data/history.json`) and what it learnt
    from those pages (`data/store-cache.json`) to the repo,
 3. builds the site (`npm run build` → `dist-site/`) and publishes it.
